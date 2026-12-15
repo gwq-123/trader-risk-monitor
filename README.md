@@ -15,7 +15,10 @@
 - 在线演示地址：<https://gwq-123.github.io/trader-risk-monitor/>
 - GitHub 仓库：<https://github.com/gwq-123/trader-risk-monitor>
 - 单文件离线备份：`backup/trader-risk-demo.html`，下载后双击即可在浏览器打开，断网也能演示。
-- 上班后继续优化：登录 GitHub 可在仓库中直接编辑文件，或下载 ZIP / Clone 到办公电脑；推送或上传到 `main` 分支后，GitHub Pages 会自动更新网页。
+- 上班后继续优化：
+  - 浏览器方式：打开仓库，点击 `Code → Download ZIP` 下载，或直接在 GitHub 网页端编辑；
+  - 命令行方式：`git clone https://github.com/gwq-123/trader-risk-monitor.git`。
+- 修改后推送到 `main` 分支，GitHub Pages 会自动重新部署网页。
 - 本仓库为公开仓库。页面虽然使用模拟数据，但请不要继续上传真实机构、人员、交易或内部制度原文；演示版应保持脱敏。
 
 ## 页面与功能
